@@ -73,29 +73,20 @@
 
     <main class="page">
         <!-- Unique Hero Section with Live Clinic Status & Appointment Finder -->
-        <section class="hero"
-            style="background:linear-gradient(135deg, rgba(52, 120, 246, 0.08) 0%, rgba(24, 168, 137, 0.06) 100%);padding:45px 0 55px">
+        <section class="hero">
             <div class="container hero-grid" style="align-items:center">
                 <div>
                     <div class="clinic-status-badge">
                         <span class="pulse-dot"></span>
                         <span class="badge-text">Open Today · 8:30 AM – 6:30 PM · Same-Day Appointments Available</span>
                     </div>
-                    <h1
-                        style="font-size:clamp(28px,4.5vw,56px);line-height:1.08;letter-spacing:-.04em;margin:10px 0 16px;word-break:break-word">
-                        Whole-child healthcare <span>designed around your family.</span>
-                    </h1>
-                    <p style="font-size:16.5px;color:var(--muted);max-width:540px;line-height:1.6;margin-bottom:24px">
-                        Dedicated pediatricians delivering comprehensive medical care, developmental tracking, and
-                        gentle clinical experiences from newborn checkups through adolescence.
-                    </p>
+                    <h1>Whole-child healthcare <span>designed around your family.</span></h1>
+                    <p style="margin-bottom:18px">Dedicated pediatricians delivering comprehensive medical care, developmental tracking, and gentle clinical experiences.</p>
 
                     <!-- Instant Appointment Finder Card -->
-                    <div class="card"
-                        style="padding:22px;background:var(--white);border-radius:20px;box-shadow:var(--shadow);overflow:hidden">
-                        <h3 style="margin:0 0 12px;font-size:17px;color:var(--ink)">⚡ Quick Appointment Finder</h3>
-                        <form class="appointment-finder-form"
-                            onsubmit="event.preventDefault();window.location='contact.html#booking';">
+                    <div class="card" style="padding:20px;background:var(--white);border-radius:20px;box-shadow:var(--shadow);overflow:hidden">
+                        <h3 style="margin:0 0 12px;font-size:16px;color:var(--ink)">⚡ Quick Appointment Finder</h3>
+                        <form class="appointment-finder-form" onsubmit="event.preventDefault();window.location='contact.html#booking';">
                             <div class="field" style="margin:0">
                                 <label style="font-size:12px">Child's Age Group</label>
                                 <select style="padding:8px 12px;font-size:13.5px;width:100%">
@@ -117,16 +108,13 @@
                                 </select>
                             </div>
                             <div class="field full" style="margin-top:6px">
-                                <button class="btn btn-primary"
-                                    style="width:100%;justify-content:center;white-space:normal;text-align:center">Find
-                                    Available Appointment Slots →</button>
+                                <button class="btn btn-primary" style="width:100%;justify-content:center;white-space:normal;text-align:center">Find Available Appointment Slots →</button>
                             </div>
                         </form>
                     </div>
                 </div>
                 <div class="hero-art">
-                    <img src="assets/familyhome.jfif" alt="Pediatric doctor consulting with a family in a warm clinic"
-                        style="border-radius:28px;box-shadow:var(--shadow);max-height:480px;width:100%;object-fit:cover">
+                    <img src="assets/familyhome.jfif" alt="Pediatric doctor consulting with a family in a warm clinic" style="border-radius:24px;box-shadow:var(--shadow);max-height:380px;width:100%;object-fit:cover">
                 </div>
             </div>
         </section>
@@ -271,7 +259,7 @@
                             alt="Dr. Maya Rao">
                         <div class="doctor-body">
                             <div style="display:flex;justify-content:space-between;align-items:center">
-                                <span class="status green">Available Today</span>
+                                <span class="status green" role="status">Available Today</span>
                                 <small style="color:var(--muted)">3 Slots Open</small>
                             </div>
                             <h3 style="margin:10px 0 4px">Dr. Maya Rao, MD</h3>
@@ -288,7 +276,7 @@
                             alt="Dr. Arjun Mehta">
                         <div class="doctor-body">
                             <div style="display:flex;justify-content:space-between;align-items:center">
-                                <span class="status green">Available Today</span>
+                                <span class="status green" role="status">Available Today</span>
                                 <small style="color:var(--muted)">2 Slots Open</small>
                             </div>
                             <h3 style="margin:10px 0 4px">Dr. Arjun Mehta, MD</h3>
@@ -427,7 +415,7 @@
                             234-5678</a>
                     </div>
                     <div class="card" style="border-left:5px solid var(--mint)">
-                        <span class="status green" style="margin-bottom:10px">🏥 Same-Day Clinic</span>
+                        <span class="status green" role="status" style="margin-bottom:10px">🏥 Same-Day Clinic</span>
                         <h3>Book Clinic Visit</h3>
                         <p style="font-size:13.5px;color:var(--muted)">For earache, sore throat, persistent fever,
                             vomiting, minor cuts, asthma flare-ups, or suspected sprains.</p>
@@ -435,7 +423,7 @@
                             Same-Day Visit</a>
                     </div>
                     <div class="card" style="border-left:5px solid #ef4444">
-                        <span class="status orange" style="margin-bottom:10px">🚨 Emergency Room / 911</span>
+                        <span class="status orange" role="status" style="margin-bottom:10px">🚨 Emergency Room / 911</span>
                         <h3>Go to Nearest ER</h3>
                         <p style="font-size:13.5px;color:var(--muted)">For severe shortness of breath, fever in baby
                             under 3 months, seizures, head trauma, or unresponsiveness.</p>
